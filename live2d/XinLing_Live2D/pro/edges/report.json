@@ -1,0 +1,459 @@
+{
+  "version": "8.5",
+  "raw_psd_sha256": "97cc3497034e0ab2f6e2915375647b0ca53f835969032be0273e5c69b153b410",
+  "raw_manifest_sha256": "1b510660ab57720fa682772ec4aadb2b03123f0540c281c9fb1f3154bcf6c95a",
+  "package": {
+    "psd": "pro\\XinLingPro.psd",
+    "manifest": "pro\\layers_manifest_XinLingPro.json",
+    "composite": "pro\\XinLingPro_closed_mouth_composite.png"
+  },
+  "psd_sha256": "97cc3497034e0ab2f6e2915375647b0ca53f835969032be0273e5c69b153b410",
+  "layers": [
+    {
+      "policy": "contour+rgb",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "back_hair",
+      "name": "后发_BackHair"
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 1,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [
+        "ambiguous_matte_or_ink"
+      ],
+      "role": "ear_R",
+      "name": "猫耳_CatEarR",
+      "ab": "001_ab.png",
+      "crop_origin": [
+        1120,
+        97
+      ]
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "ear_L",
+      "name": "猫耳_CatEarL"
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 21,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [
+        "ambiguous_matte_or_ink"
+      ],
+      "role": "leg_R",
+      "name": "腿_LegR",
+      "ab": "003_ab.png",
+      "crop_origin": [
+        1309,
+        3012
+      ]
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 32,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [
+        "ambiguous_matte_or_ink"
+      ],
+      "role": "leg_L",
+      "name": "腿_LegL",
+      "ab": "004_ab.png",
+      "crop_origin": [
+        1674,
+        3012
+      ]
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 2,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [
+        "ambiguous_matte_or_ink"
+      ],
+      "role": "skirt",
+      "name": "裙子_Skirt",
+      "ab": "005_ab.png",
+      "crop_origin": [
+        1352,
+        2027
+      ]
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 60,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [
+        "ambiguous_matte_or_ink"
+      ],
+      "role": "shirt",
+      "name": "衬衫_Shirt",
+      "ab": "006_ab.png",
+      "crop_origin": [
+        1705,
+        1103
+      ]
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 4,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [
+        "ambiguous_matte_or_ink"
+      ],
+      "role": "neck",
+      "name": "脖子_Neck",
+      "ab": "007_ab.png",
+      "crop_origin": [
+        1582,
+        911
+      ]
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "collar",
+      "name": "前衣领_Collar"
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 143,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [
+        "ambiguous_matte_or_ink"
+      ],
+      "role": "ribbon",
+      "name": "领结_Ribbon",
+      "ab": "009_ab.png",
+      "crop_origin": [
+        1624,
+        1471
+      ]
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "face_base",
+      "name": "脸_Face"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "cheek_blush",
+      "name": "腮红_BlushR"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "cheek_blush",
+      "name": "腮红_BlushL"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_white_R",
+      "name": "眼白_EyeWhiteR"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "iris_R",
+      "name": "虹膜_IrisFullR"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_white_L",
+      "name": "眼白_EyeWhiteL"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "iris_L",
+      "name": "虹膜_IrisFullL"
+    },
+    {
+      "policy": "rgb_only",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "lower_eyelid_skin_R",
+      "name": "下眼睑_LowerEyelidMaskR"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_lower_lash_R",
+      "name": "下眼线_EyelashLowerR"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "outer_corner_hook_R",
+      "name": "外眼角_OuterCornerHookR"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_upper_lash_R",
+      "name": "睫毛_EyelashUpperR"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_open_shading_R",
+      "name": "眼影_EyeTopShadowR"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_closed_R",
+      "name": "闭眼_EyeClosedR"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_smile_R",
+      "name": "笑眼_EyeSmileR"
+    },
+    {
+      "policy": "rgb_only",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "lower_eyelid_skin_L",
+      "name": "下眼睑_LowerEyelidMaskL"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_lower_lash_L",
+      "name": "下眼线_EyelashLowerL"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "outer_corner_hook_L",
+      "name": "外眼角_OuterCornerHookL"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_upper_lash_L",
+      "name": "睫毛_EyelashUpperL"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_open_shading_L",
+      "name": "眼影_EyeTopShadowL"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_closed_L",
+      "name": "闭眼_EyeClosedL"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "eye_smile_L",
+      "name": "笑眼_EyeSmileL"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "mouth_closed",
+      "name": "闭嘴_MouthClosed"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "mouth_mask",
+      "name": "嘴型遮罩_MouthMask"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "mouth_inner",
+      "name": "口腔_MouthInner"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "mouth_lower_lip",
+      "name": "下唇_MouthLower"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "mouth_upper_lip",
+      "name": "上唇_MouthUpper"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "brow_R",
+      "name": "眉毛_EyebrowR"
+    },
+    {
+      "policy": "preserve",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "brow_L",
+      "name": "眉毛_EyebrowL"
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "side_hair_R",
+      "name": "侧发_SideHairR"
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 11,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [
+        "ambiguous_matte_or_ink"
+      ],
+      "role": "side_hair_L",
+      "name": "侧发_SideHairL",
+      "ab": "039_ab.png",
+      "crop_origin": [
+        1907,
+        398
+      ]
+    },
+    {
+      "policy": "contour+rgb",
+      "suspect": 0,
+      "repaired": 0,
+      "alpha_changed": 0,
+      "review": [],
+      "role": "front_hair",
+      "name": "刘海_FrontBangs"
+    }
+  ],
+  "review_required": true,
+  "elapsed_sec": 36.973,
+  "polish_sec": 11.767,
+  "roundtrip": true,
+  "changed_alpha_px": 0,
+  "repaired_rgb_px": 0,
+  "review_layers": [
+    "猫耳_CatEarR",
+    "腿_LegR",
+    "腿_LegL",
+    "裙子_Skirt",
+    "衬衫_Shirt",
+    "脖子_Neck",
+    "领结_Ribbon",
+    "侧发_SideHairL"
+  ],
+  "qc_pass": true,
+  "qc_errors": [],
+  "rest_psnr_db": 30.34,
+  "qc_report": "pro\\qc\\qc_report.json",
+  "edge_report": "pro\\edges\\report.json"
+}

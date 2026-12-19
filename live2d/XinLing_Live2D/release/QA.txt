@@ -1,0 +1,7 @@
+XinLingPro   2026-12-18
+原图 XinLing.v3.skin1.raw.png 991 × 1587。采用本机 Real-ESRGAN 动漫模型超分至 3328 × 4992 画布，本地手工遮罩与补绘，41 层扁平 PSD。
+EasyVtuberLive2D P1.5 通过。THA4 mode_07 本机 CUDA 双遍 9×9 采样，非预览绑定。原生 MOC3、39 个网格、45 个变形器、62 个参数、14 组物理。
+Core JS 4.2.2 求值，JS 版没有一致性检查接口，另用 VTube Studio 官方 Core DLL 5.0.0 校验文件，通过。VTS 映射 60 fps 仿真通过。未启用真人摄像头、麦克风和 OBS。motion.gif 由 Core 参数序列渲染，不是实机录像。
+对照检查例外：经两次调整和九姿态人工比对，THA4 Warped 平均 PSNR 26.34 dB，低于建议的 26.5 dB，轮廓 IoU 0.968。大角度时发尾和下颌有偏差，已按项目规则记录 tha4_teacher_mismatch 放行。无硬错误。安装包仅在原始运行包上增加头像和头像配置。
+项目文件存放在 D:\projects\tsubasa_studio\virtual_character\XinLing_Live2D。分层源文件在 pro，编译和审查在 fine3，打包记录在 release。无 Cubism Editor .cmo3 工程。
+制作权重位于 E:\models\XinLing\tha4\data\tha4。EasyVtuberLive2D 的环境说明将 THA4 权重标注为非商用，商业用途前请另行核实权重及角色授权。

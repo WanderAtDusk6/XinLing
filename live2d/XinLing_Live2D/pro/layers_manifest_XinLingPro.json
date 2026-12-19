@@ -1,0 +1,689 @@
+{
+  "psd": "XinLingPro.psd",
+  "tier": "fullbody",
+  "canvas": [
+    3328,
+    4992
+  ],
+  "head_tilt_deg": 0.0,
+  "clipping_semantics": "photoshop_base_drawn_mouthmask_sqrt_encoded",
+  "layers": [
+    {
+      "name": "后发_BackHair",
+      "role": "back_hair",
+      "group": "back_hair",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1133,
+        390,
+        2146,
+        1153
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "猫耳_CatEarR",
+      "role": "ear_R",
+      "group": "ear_R",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1128,
+        105,
+        1502,
+        605
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "猫耳_CatEarL",
+      "role": "ear_L",
+      "group": "ear_L",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1804,
+        101,
+        2176,
+        599
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "腿_LegR",
+      "role": "leg_R",
+      "group": "leg_R",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1317,
+        3020,
+        1693,
+        4940
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "腿_LegL",
+      "role": "leg_L",
+      "group": "leg_L",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1682,
+        3020,
+        2010,
+        4940
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "裙子_Skirt",
+      "role": "skirt",
+      "group": "skirt",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1034,
+        2035,
+        2286,
+        3234
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "衬衫_Shirt",
+      "role": "shirt",
+      "group": "shirt",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        839,
+        1111,
+        2491,
+        3074
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "脖子_Neck",
+      "role": "neck",
+      "group": "neck",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1555,
+        919,
+        1826,
+        1275
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "前衣领_Collar",
+      "role": "collar",
+      "group": "shirt",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1284,
+        1101,
+        2084,
+        1523
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "领结_Ribbon",
+      "role": "ribbon",
+      "group": "ribbon",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1480,
+        1479,
+        1893,
+        1872
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "脸_Face",
+      "role": "face_base",
+      "group": "face",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1414,
+        368,
+        1984,
+        1077
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "腮红_BlushR",
+      "role": "cheek_blush",
+      "group": "face",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1468,
+        862,
+        1567,
+        913
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "腮红_BlushL",
+      "role": "cheek_blush",
+      "group": "face",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1811,
+        862,
+        1910,
+        913
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "眼白_EyeWhiteR",
+      "role": "eye_white_R",
+      "group": "eye_R",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1458,
+        737,
+        1595,
+        849
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "虹膜_IrisFullR",
+      "role": "iris_R",
+      "group": "eye_R",
+      "visible_default": true,
+      "clip_to": "眼白_EyeWhiteR",
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1498,
+        739,
+        1593,
+        852
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "眼白_EyeWhiteL",
+      "role": "eye_white_L",
+      "group": "eye_L",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1768,
+        735,
+        1910,
+        840
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "虹膜_IrisFullL",
+      "role": "iris_L",
+      "group": "eye_L",
+      "visible_default": true,
+      "clip_to": "眼白_EyeWhiteL",
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1772,
+        729,
+        1867,
+        842
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "下眼睑_LowerEyelidMaskR",
+      "role": "lower_eyelid_skin_R",
+      "group": "eye_R",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1481,
+        841,
+        1610,
+        860
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "下眼线_EyelashLowerR",
+      "role": "eye_lower_lash_R",
+      "group": "eye_R",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1485,
+        827,
+        1606,
+        849
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "外眼角_OuterCornerHookR",
+      "role": "outer_corner_hook_R",
+      "group": "eye_R",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1427,
+        781,
+        1491,
+        840
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "睫毛_EyelashUpperR",
+      "role": "eye_upper_lash_R",
+      "group": "eye_R",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1412,
+        713,
+        1606,
+        802
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "眼影_EyeTopShadowR",
+      "role": "eye_open_shading_R",
+      "group": "eye_R",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1413,
+        716,
+        1606,
+        800
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "闭眼_EyeClosedR",
+      "role": "eye_closed_R",
+      "group": "eye_R",
+      "visible_default": false,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1471,
+        805,
+        1620,
+        833
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "笑眼_EyeSmileR",
+      "role": "eye_smile_R",
+      "group": "eye_R",
+      "visible_default": false,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1471,
+        792,
+        1620,
+        824
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "下眼睑_LowerEyelidMaskL",
+      "role": "lower_eyelid_skin_L",
+      "group": "eye_L",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1755,
+        831,
+        1884,
+        850
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "下眼线_EyelashLowerL",
+      "role": "eye_lower_lash_L",
+      "group": "eye_L",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1759,
+        817,
+        1880,
+        839
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "外眼角_OuterCornerHookL",
+      "role": "outer_corner_hook_L",
+      "group": "eye_L",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1885,
+        770,
+        1939,
+        820
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "睫毛_EyelashUpperL",
+      "role": "eye_upper_lash_L",
+      "group": "eye_L",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1753,
+        705,
+        1946,
+        794
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "眼影_EyeTopShadowL",
+      "role": "eye_open_shading_L",
+      "group": "eye_L",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1753,
+        706,
+        1946,
+        780
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "闭眼_EyeClosedL",
+      "role": "eye_closed_L",
+      "group": "eye_L",
+      "visible_default": false,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1745,
+        795,
+        1894,
+        823
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "笑眼_EyeSmileL",
+      "role": "eye_smile_L",
+      "group": "eye_L",
+      "visible_default": false,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1745,
+        782,
+        1894,
+        814
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "闭嘴_MouthClosed",
+      "role": "mouth_closed",
+      "group": "face",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1630,
+        933,
+        1752,
+        955
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "嘴型遮罩_MouthMask",
+      "role": "mouth_mask",
+      "group": "face",
+      "visible_default": false,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1629,
+        919,
+        1751,
+        994
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "口腔_MouthInner",
+      "role": "mouth_inner",
+      "group": "face",
+      "visible_default": false,
+      "clip_to": "嘴型遮罩_MouthMask",
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1620,
+        910,
+        1760,
+        1003
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "下唇_MouthLower",
+      "role": "mouth_lower_lip",
+      "group": "face",
+      "visible_default": false,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1630,
+        928,
+        1752,
+        996
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "上唇_MouthUpper",
+      "role": "mouth_upper_lip",
+      "group": "face",
+      "visible_default": false,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1630,
+        918,
+        1752,
+        933
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "眉毛_EyebrowR",
+      "role": "brow_R",
+      "group": "brow_R",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1447,
+        709,
+        1582,
+        733
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "眉毛_EyebrowL",
+      "role": "brow_L",
+      "group": "brow_L",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1781,
+        696,
+        1916,
+        720
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "侧发_SideHairR",
+      "role": "side_hair_R",
+      "group": "side_hair_R",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1066,
+        337,
+        1484,
+        1124
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "侧发_SideHairL",
+      "role": "side_hair_L",
+      "group": "side_hair_L",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1879,
+        390,
+        2258,
+        1099
+      ],
+      "whitelist_max_cc": 1
+    },
+    {
+      "name": "刘海_FrontBangs",
+      "role": "front_hair",
+      "group": "front_hair",
+      "visible_default": true,
+      "clip_to": null,
+      "source": "manual_local_RealESRGAN",
+      "bbox_xyxy": [
+        1310,
+        55,
+        2037,
+        822
+      ],
+      "whitelist_max_cc": 1
+    }
+  ],
+  "states": {
+    "default_eye_open_mouth_closed": {
+      "visible_overrides": {}
+    },
+    "eye_closed": {
+      "visible_overrides": {
+        "眼白_EyeWhiteR": false,
+        "眼白_EyeWhiteL": false,
+        "虹膜_IrisFullR": false,
+        "虹膜_IrisFullL": false,
+        "下眼睑_LowerEyelidMaskR": false,
+        "下眼睑_LowerEyelidMaskL": false,
+        "下眼线_EyelashLowerR": false,
+        "下眼线_EyelashLowerL": false,
+        "外眼角_OuterCornerHookR": false,
+        "外眼角_OuterCornerHookL": false,
+        "睫毛_EyelashUpperR": false,
+        "睫毛_EyelashUpperL": false,
+        "眼影_EyeTopShadowR": false,
+        "眼影_EyeTopShadowL": false,
+        "闭眼_EyeClosedR": true,
+        "闭眼_EyeClosedL": true
+      }
+    },
+    "eye_smile": {
+      "visible_overrides": {
+        "眼白_EyeWhiteR": false,
+        "眼白_EyeWhiteL": false,
+        "虹膜_IrisFullR": false,
+        "虹膜_IrisFullL": false,
+        "下眼睑_LowerEyelidMaskR": false,
+        "下眼睑_LowerEyelidMaskL": false,
+        "下眼线_EyelashLowerR": false,
+        "下眼线_EyelashLowerL": false,
+        "外眼角_OuterCornerHookR": false,
+        "外眼角_OuterCornerHookL": false,
+        "睫毛_EyelashUpperR": false,
+        "睫毛_EyelashUpperL": false,
+        "眼影_EyeTopShadowR": false,
+        "眼影_EyeTopShadowL": false,
+        "笑眼_EyeSmileR": true,
+        "笑眼_EyeSmileL": true
+      }
+    },
+    "mouth_open": {
+      "visible_overrides": {
+        "闭嘴_MouthClosed": false,
+        "嘴型遮罩_MouthMask": true,
+        "口腔_MouthInner": true,
+        "下唇_MouthLower": true,
+        "上唇_MouthUpper": true
+      }
+    }
+  },
+  "collar_y": 1113.53,
+  "meta": {
+    "edge_stage": {
+      "version": "8.5",
+      "raw_psd_sha256": "97cc3497034e0ab2f6e2915375647b0ca53f835969032be0273e5c69b153b410",
+      "raw_manifest_sha256": "1b510660ab57720fa682772ec4aadb2b03123f0540c281c9fb1f3154bcf6c95a"
+    }
+  }
+}

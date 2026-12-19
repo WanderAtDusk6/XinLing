@@ -1,0 +1,10 @@
+{
+  "bypassed": [
+    "tha4_teacher_mismatch"
+  ],
+  "patterns": [
+    "tha4_teacher_mismatch"
+  ],
+  "reason": "Nine THA4 Merged/Core poses inspected after two refits. At extreme pitch the hair tips and jaw contours vary slightly and the native lines remain sharper. Facial features follow the same turn direction without visible separation. Warped PSNR 26.34 dB vs 26.5, silhouette IoU 0.968. Preserving the clean native edges and independent hair.",
+  "principle": "自然 = 像 THA；门限只是辅助定位，绕过前须修复尝试并与 THA 并排对比。"
+}

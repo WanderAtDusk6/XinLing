@@ -1,0 +1,18 @@
+XinLingPro  |  VTube Studio 快速开始
+
+01   从 Steam 库启动 VTube Studio，或双击旁边的「启动 VTube Studio」。
+     如果安装时软件已开，请先完全退出再打开。双击背景可显示左侧工具栏。
+
+02   点左侧人形模型图标，选择带黑白猫耳头像的 XinLingPro。
+     XinLing 是之前的试用版，可随时切换回去。模型已放在 Live2DModels 下，无需另导入 PSD 或 MOC3。
+     滚轮可以缩放，拖动人物可以调整画面。直播时建议先把脸和肩膀放大到舒适的大小。
+
+03   点齿轮 → 摄像头，选自己的摄像头和 Google MediaPipe，打开追踪。
+     坐正，脸朝前，睁眼、自然闭嘴，点校准。先试试看左右转头、眨眼、张嘴。
+     想单眼眨眼时，把 Link Eye Blinking（同步眨眼）设为 Never（从不）。
+
+04   普通使用只开摄像头。想用声音驱动口型，再在麦克风设置选输入设备并启用
+     Advanced Lipsync，按提示校准 A、I、U、E、O。避免同时让其他软件占用摄像头。
+
+找不到角色时，检查模型选择列表，确认没有搜索过滤。只需启动 VTube Studio，
+无需打开 ComfyUI、Python 或 THA4。E:\models\XinLing 内的权重用于制作，日常运行不需要。

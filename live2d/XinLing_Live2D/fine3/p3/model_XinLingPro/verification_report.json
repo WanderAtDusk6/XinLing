@@ -1,0 +1,13 @@
+{
+  "pass": true,
+  "evaluator": "official_cubism_core_4.2.2",
+  "consistency": 1,
+  "visual_review": "required",
+  "uv_oob": 0,
+  "poses_tested": 112,
+  "total_flipped_triangles": 0,
+  "zero_crossing_slope_ratio_x": 1.0,
+  "zero_crossing_slope_ratio_y": 1.0,
+  "errors": [],
+  "physics_gate_pass": true
+}

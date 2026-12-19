@@ -1,0 +1,30 @@
+{
+  "source_sha256": {
+    "psd": "97cc3497034e0ab2f6e2915375647b0ca53f835969032be0273e5c69b153b410",
+    "manifest": "96232bd8f682553ee8fcb2904bdabceea51f720d7549a655863875b885fcd867"
+  },
+  "teacher_sha256": "93e99ae7954ff565cb9e5666ab90626f0c985c89d798a3ee829eb7b988486690",
+  "calibrated_sha256": "9eddcaefdc72d69ef3ba7ddb1bcff80fc82571592decee08f8ffa34bb2a78584",
+  "release_approved": false,
+  "variants": {
+    "XinLingPro": {
+      "core": "4.2.2",
+      "audit_failures": [],
+      "extended_failures": [
+        "tha4_teacher_mismatch"
+      ],
+      "vts_sim_passed": true,
+      "hard_failures": [],
+      "soft_blocking": [
+        "tha4_teacher_mismatch"
+      ],
+      "gate_bypass": {
+        "bypassed": [],
+        "patterns": [],
+        "reason": "",
+        "principle": "自然 = 像 THA；门限只是辅助定位，绕过前须修复尝试并与 THA 并排对比。"
+      },
+      "manual_review": "required"
+    }
+  }
+}

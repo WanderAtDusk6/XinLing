@@ -1,0 +1,512 @@
+{
+  "model": "XinLingPro",
+  "moc_sha256": "95a22ffe48df9a1190e38094eb6168ca79f5079c7e91b9ea8338c65d63d1dfd5",
+  "core": "4.2.2",
+  "geometry": {
+    "pass": true,
+    "evaluator": "official_cubism_core_4.2.2",
+    "consistency": 1,
+    "visual_review": "required",
+    "uv_oob": 0,
+    "poses_tested": 112,
+    "total_flipped_triangles": 0,
+    "zero_crossing_slope_ratio_x": 1.0,
+    "zero_crossing_slope_ratio_y": 1.0,
+    "errors": [],
+    "physics_gate_pass": true
+  },
+  "static_pm_psnr": 75.9,
+  "leg_drift_px": {
+    "R": 0.0,
+    "L": 0.0
+  },
+  "lash_ratio": {
+    "blinkR": 0.8739368319511414,
+    "smileR": 0.8173353672027588,
+    "blinkL": 0.8641974329948425,
+    "smileL": 0.7797569632530212
+  },
+  "closed_eye_alpha": {
+    "blinkR": 0.0,
+    "smileR": 0.0,
+    "lean-1R": 0.0,
+    "lean1R": 0.0,
+    "blinkL": 0.0,
+    "smileL": 0.0,
+    "lean-1L": 0.0,
+    "lean1L": 0.0
+  },
+  "mouth_area_peak": {
+    "rest": [
+      0.0,
+      0.0
+    ],
+    "mouth0.025": [
+      2.5477957725524902,
+      0.12815335392951965
+    ],
+    "mouth0.05": [
+      12.888396263122559,
+      0.25950193405151367
+    ],
+    "mouth0.075": [
+      38.973365783691406,
+      0.47162875533103943
+    ],
+    "mouth0.1": [
+      69.66558837890625,
+      0.6952317953109741
+    ],
+    "mouth0.15": [
+      160.42681884765625,
+      0.8984359502792358
+    ],
+    "mouth0.25": [
+      590.8717041015625,
+      1.0
+    ],
+    "mouth0.5": [
+      1968.728271484375,
+      1.0
+    ],
+    "mouth0.75": [
+      3017.80615234375,
+      1.0
+    ],
+    "mouth1": [
+      3827.635498046875,
+      1.0
+    ]
+  },
+  "review_poses": {
+    "rest": {},
+    "blink": {
+      "ParamEyeLOpen": 0,
+      "ParamEyeROpen": 0
+    },
+    "smile": {
+      "ParamEyeLOpen": 0,
+      "ParamEyeROpen": 0,
+      "ParamEyeRSmile": 1,
+      "ParamEyeLSmile": 1
+    },
+    "eye0.75": {
+      "ParamEyeROpen": 0.75,
+      "ParamEyeLOpen": 0.75
+    },
+    "eye0.5": {
+      "ParamEyeROpen": 0.5,
+      "ParamEyeLOpen": 0.5
+    },
+    "eye0.375": {
+      "ParamEyeROpen": 0.375,
+      "ParamEyeLOpen": 0.375
+    },
+    "eye0.25": {
+      "ParamEyeROpen": 0.25,
+      "ParamEyeLOpen": 0.25
+    },
+    "eye0.125": {
+      "ParamEyeROpen": 0.125,
+      "ParamEyeLOpen": 0.125
+    },
+    "mouth0.025": {
+      "ParamMouthOpenY": 0.025
+    },
+    "mouth0.05": {
+      "ParamMouthOpenY": 0.05
+    },
+    "mouth0.075": {
+      "ParamMouthOpenY": 0.075
+    },
+    "mouth0.1": {
+      "ParamMouthOpenY": 0.1
+    },
+    "mouth0.15": {
+      "ParamMouthOpenY": 0.15
+    },
+    "mouth0.25": {
+      "ParamMouthOpenY": 0.25
+    },
+    "mouth0.5": {
+      "ParamMouthOpenY": 0.5
+    },
+    "mouth0.75": {
+      "ParamMouthOpenY": 0.75
+    },
+    "mouth1": {
+      "ParamMouthOpenY": 1
+    },
+    "wink-1": {
+      "ParamEyeLOpen": 0,
+      "ParamEyeBallX": -1
+    },
+    "lean-1": {
+      "ParamAngleZ": -30,
+      "ParamAngleY": -30,
+      "ParamAngleX": -30,
+      "ParamBodyAngleZ": -9,
+      "ParamBodyAngleX": -9,
+      "ParamBreath": 1,
+      "ParamEyeROpen": 0,
+      "ParamEyeLOpen": 0
+    },
+    "hem-1": {
+      "ParamSkirtSwing1": -1,
+      "ParamSkirtSwing2": -1,
+      "ParamSleeve1": -1,
+      "ParamSleeve2": -1,
+      "ParamRibbonSwing": -1,
+      "ParamBowTipL": 1
+    },
+    "hair-1_-1": {
+      "ParamHairSide1": -1,
+      "ParamHairSide2": -1,
+      "ParamHairFront1": -1,
+      "ParamHairFront2": -1,
+      "ParamAngleX": -25
+    },
+    "hair-1_0": {
+      "ParamHairSide1": -1,
+      "ParamHairSide2": -1,
+      "ParamHairFront1": 0,
+      "ParamHairFront2": 0,
+      "ParamAngleX": -25
+    },
+    "hair-1_1": {
+      "ParamHairSide1": -1,
+      "ParamHairSide2": -1,
+      "ParamHairFront1": 1,
+      "ParamHairFront2": 1,
+      "ParamAngleX": -25
+    },
+    "wink1": {
+      "ParamEyeROpen": 0,
+      "ParamEyeBallX": 1
+    },
+    "lean1": {
+      "ParamAngleZ": 30,
+      "ParamAngleY": 30,
+      "ParamAngleX": 30,
+      "ParamBodyAngleZ": 9,
+      "ParamBodyAngleX": 9,
+      "ParamBreath": 1,
+      "ParamEyeROpen": 0,
+      "ParamEyeLOpen": 0
+    },
+    "hem1": {
+      "ParamSkirtSwing1": 1,
+      "ParamSkirtSwing2": 1,
+      "ParamSleeve1": 1,
+      "ParamSleeve2": 1,
+      "ParamRibbonSwing": 1,
+      "ParamBowTipL": -1
+    },
+    "hair1_-1": {
+      "ParamHairSide1": 1,
+      "ParamHairSide2": 1,
+      "ParamHairFront1": -1,
+      "ParamHairFront2": -1,
+      "ParamAngleX": 25
+    },
+    "hair1_0": {
+      "ParamHairSide1": 1,
+      "ParamHairSide2": 1,
+      "ParamHairFront1": 0,
+      "ParamHairFront2": 0,
+      "ParamAngleX": 25
+    },
+    "hair1_1": {
+      "ParamHairSide1": 1,
+      "ParamHairSide2": 1,
+      "ParamHairFront1": 1,
+      "ParamHairFront2": 1,
+      "ParamAngleX": 25
+    },
+    "split-1_-1": {
+      "ParamHairSide1": -1,
+      "ParamHairSide2": -1,
+      "ParamHairFront1": -1,
+      "ParamHairFront2": -1
+    },
+    "split-1_0": {
+      "ParamHairSide1": -1,
+      "ParamHairSide2": -1,
+      "ParamHairFront1": 0,
+      "ParamHairFront2": 0
+    },
+    "split-1_1": {
+      "ParamHairSide1": -1,
+      "ParamHairSide2": -1,
+      "ParamHairFront1": 1,
+      "ParamHairFront2": 1
+    },
+    "split0_-1": {
+      "ParamHairSide1": 0,
+      "ParamHairSide2": 0,
+      "ParamHairFront1": -1,
+      "ParamHairFront2": -1
+    },
+    "split0_0": {
+      "ParamHairSide1": 0,
+      "ParamHairSide2": 0,
+      "ParamHairFront1": 0,
+      "ParamHairFront2": 0
+    },
+    "split0_1": {
+      "ParamHairSide1": 0,
+      "ParamHairSide2": 0,
+      "ParamHairFront1": 1,
+      "ParamHairFront2": 1
+    },
+    "split1_-1": {
+      "ParamHairSide1": 1,
+      "ParamHairSide2": 1,
+      "ParamHairFront1": -1,
+      "ParamHairFront2": -1
+    },
+    "split1_0": {
+      "ParamHairSide1": 1,
+      "ParamHairSide2": 1,
+      "ParamHairFront1": 0,
+      "ParamHairFront2": 0
+    },
+    "split1_1": {
+      "ParamHairSide1": 1,
+      "ParamHairSide2": 1,
+      "ParamHairFront1": 1,
+      "ParamHairFront2": 1
+    },
+    "root-1": {
+      "ParamAngleY": -25,
+      "ParamAngleX": -15,
+      "ParamEarTwitchL": -1,
+      "ParamEarTwitchR": 1,
+      "ParamHairSide1": 1,
+      "ParamHairFront1": -1
+    },
+    "root1": {
+      "ParamAngleY": -25,
+      "ParamAngleX": 15,
+      "ParamEarTwitchL": 1,
+      "ParamEarTwitchR": -1,
+      "ParamHairSide1": -1,
+      "ParamHairFront1": 1
+    },
+    "body-1_-1_-1": {
+      "ParamBodyAngleX": -10,
+      "ParamBodyAngleY": -10,
+      "ParamBodyAngleZ": -10,
+      "ParamBreath": 1,
+      "ParamSleeve1": 1,
+      "ParamSleeve2": 1,
+      "ParamAngleX": -30,
+      "ParamAngleY": -30,
+      "ParamAngleZ": -30
+    },
+    "body-1_-1_1": {
+      "ParamBodyAngleX": -10,
+      "ParamBodyAngleY": -10,
+      "ParamBodyAngleZ": 10,
+      "ParamBreath": 1,
+      "ParamSleeve1": -1,
+      "ParamSleeve2": -1,
+      "ParamAngleX": -30,
+      "ParamAngleY": -30,
+      "ParamAngleZ": 30
+    },
+    "body-1_1_-1": {
+      "ParamBodyAngleX": -10,
+      "ParamBodyAngleY": 10,
+      "ParamBodyAngleZ": -10,
+      "ParamBreath": 1,
+      "ParamSleeve1": 1,
+      "ParamSleeve2": 1,
+      "ParamAngleX": -30,
+      "ParamAngleY": 30,
+      "ParamAngleZ": -30
+    },
+    "body-1_1_1": {
+      "ParamBodyAngleX": -10,
+      "ParamBodyAngleY": 10,
+      "ParamBodyAngleZ": 10,
+      "ParamBreath": 1,
+      "ParamSleeve1": -1,
+      "ParamSleeve2": -1,
+      "ParamAngleX": -30,
+      "ParamAngleY": 30,
+      "ParamAngleZ": 30
+    },
+    "body1_-1_-1": {
+      "ParamBodyAngleX": 10,
+      "ParamBodyAngleY": -10,
+      "ParamBodyAngleZ": -10,
+      "ParamBreath": 1,
+      "ParamSleeve1": 1,
+      "ParamSleeve2": 1,
+      "ParamAngleX": 30,
+      "ParamAngleY": -30,
+      "ParamAngleZ": -30
+    },
+    "body1_-1_1": {
+      "ParamBodyAngleX": 10,
+      "ParamBodyAngleY": -10,
+      "ParamBodyAngleZ": 10,
+      "ParamBreath": 1,
+      "ParamSleeve1": -1,
+      "ParamSleeve2": -1,
+      "ParamAngleX": 30,
+      "ParamAngleY": -30,
+      "ParamAngleZ": 30
+    },
+    "body1_1_-1": {
+      "ParamBodyAngleX": 10,
+      "ParamBodyAngleY": 10,
+      "ParamBodyAngleZ": -10,
+      "ParamBreath": 1,
+      "ParamSleeve1": 1,
+      "ParamSleeve2": 1,
+      "ParamAngleX": 30,
+      "ParamAngleY": 30,
+      "ParamAngleZ": -30
+    },
+    "body1_1_1": {
+      "ParamBodyAngleX": 10,
+      "ParamBodyAngleY": 10,
+      "ParamBodyAngleZ": 10,
+      "ParamBreath": 1,
+      "ParamSleeve1": -1,
+      "ParamSleeve2": -1,
+      "ParamAngleX": 30,
+      "ParamAngleY": 30,
+      "ParamAngleZ": 30
+    }
+  },
+  "preview_only": false,
+  "failures": [],
+  "automated_pass": true,
+  "release_approved": false,
+  "manual_review": "required",
+  "filter_samples": [
+    {
+      "role": "aperture_R",
+      "pose": "eye0.5",
+      "file": "filter_00.png",
+      "scale": 4,
+      "delta_gt18": 511,
+      "peak": 37
+    },
+    {
+      "role": "ear_R",
+      "pose": "root1",
+      "file": "filter_01.png",
+      "scale": 4,
+      "delta_gt18": 0,
+      "peak": 14
+    },
+    {
+      "role": "ear_R",
+      "pose": "root-1",
+      "file": "filter_02.png",
+      "scale": 4,
+      "delta_gt18": 0,
+      "peak": 14
+    },
+    {
+      "role": "side_hair_R",
+      "pose": "hair1_-1",
+      "file": "filter_03.png",
+      "scale": 4,
+      "delta_gt18": 0,
+      "peak": 4
+    },
+    {
+      "role": "aperture_L",
+      "pose": "eye0.5",
+      "file": "filter_04.png",
+      "scale": 4,
+      "delta_gt18": 438,
+      "peak": 33
+    },
+    {
+      "role": "ear_L",
+      "pose": "root1",
+      "file": "filter_05.png",
+      "scale": 4,
+      "delta_gt18": 0,
+      "peak": 10
+    },
+    {
+      "role": "ear_L",
+      "pose": "root-1",
+      "file": "filter_06.png",
+      "scale": 4,
+      "delta_gt18": 0,
+      "peak": 10
+    },
+    {
+      "role": "side_hair_L",
+      "pose": "hair1_-1",
+      "file": "filter_07.png",
+      "scale": 4,
+      "delta_gt18": 0,
+      "peak": 10
+    }
+  ],
+  "edge_stage": {
+    "version": "8.5",
+    "raw_psd_sha256": "97cc3497034e0ab2f6e2915375647b0ca53f835969032be0273e5c69b153b410",
+    "raw_manifest_sha256": "1b510660ab57720fa682772ec4aadb2b03123f0540c281c9fb1f3154bcf6c95a"
+  },
+  "atlas_filter": {
+    "format": "straight_rgba",
+    "island_bleed_px": 3,
+    "png_roundtrip": true
+  },
+  "workflow": "8.6",
+  "source_sha256": {
+    "psd": "97cc3497034e0ab2f6e2915375647b0ca53f835969032be0273e5c69b153b410",
+    "manifest": "96232bd8f682553ee8fcb2904bdabceea51f720d7549a655863875b885fcd867"
+  },
+  "composite_sha256": "2713dad5e69b7221aefd8ff37b377aecfcd896a31d89c954d8b7afaedab1048b",
+  "build_sha256": "01cadd0c7402df6f839fc4cba8e4ca79947b0027337f7a498fbbc4ea099e4128",
+  "roles_sha256": "10f33b1d46e4aa2428412e3af99f549eb0cc0548a90c0b999e07945a4a3d9dd7",
+  "files": {
+    "XinLingPro.model3.json": "8b8e1623e1988a2a37e518bf3cf8eb3219ae08c6561570060793f700fe21c6c0",
+    "XinLingPro.vtube.json": "6d0c9aedd8d6a58bcc4fe06b3a1ab8f5c017ed623d86078a88d72ca780b25761",
+    "XinLingPro.4096/texture_00.png": "46f379f70b18a390bf7f388b7fe00adef1ceef740aab33e0273cd917b23e5b55",
+    "XinLingPro.moc3": "95a22ffe48df9a1190e38094eb6168ca79f5079c7e91b9ea8338c65d63d1dfd5",
+    "XinLingPro.cdi3.json": "2f7dcf891af51cbbce2671069a28c2bbfabc159d31fa4ee110d1a3febc1b4a1e",
+    "XinLingPro.physics3.json": "4e6dee44134926c4af86b1904a11f5b2944238d2e7a77c064728dc4eed0e8573"
+  },
+  "seams": {
+    "outer_hook_clear_2px": {
+      "R": {
+        "over_down_px": 0,
+        "over_up_px": 0,
+        "tol_px": 10
+      },
+      "L": {
+        "over_down_px": 0,
+        "over_up_px": 0,
+        "tol_px": 10
+      }
+    },
+    "neck_lean-1": 0,
+    "neck_rest": 0,
+    "neck_lean1": 0,
+    "neck_body-1_-1_-1": 0,
+    "neck_body-1_-1_1": 0,
+    "neck_body-1_1_-1": 0,
+    "neck_body-1_1_1": 0,
+    "neck_body1_-1_-1": 0,
+    "neck_body1_-1_1": 0,
+    "neck_body1_1_-1": 0,
+    "neck_body1_1_1": 0,
+    "ornament_off_enclosed_holes": 0,
+    "hem_light_fraction_hem-1": 0.0,
+    "hem_light_fraction_rest": 0.0255,
+    "hem_light_fraction_hem1": 0.0096,
+    "cast_count": 0
+  }
+}
