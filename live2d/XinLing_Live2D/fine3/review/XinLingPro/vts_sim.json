@@ -1,0 +1,68 @@
+{
+  "model": "XinLingPro",
+  "vtube_sha256": "6d0c9aedd8d6a58bcc4fe06b3a1ab8f5c017ed623d86078a88d72ca780b25761",
+  "moc_sha256": "95a22ffe48df9a1190e38094eb6168ca79f5079c7e91b9ea8338c65d63d1dfd5",
+  "core": "4.2.2",
+  "fps": 60,
+  "G-VTS1": {
+    "passed": true,
+    "eye": 1.0,
+    "mouth": 0.0,
+    "form": 0.0,
+    "pitch": -15.0
+  },
+  "G-VTS2": {
+    "passed": true,
+    "winks": [
+      {
+        "side": "L",
+        "leak": 0.0,
+        "closed": 0.0,
+        "open": 0.7174
+      },
+      {
+        "side": "R",
+        "leak": 0.0,
+        "closed": 0.0,
+        "open": 0.7174
+      }
+    ]
+  },
+  "G-VTS3": {
+    "passed": true,
+    "iris_dx_right_left_yaw": {
+      "R": [
+        9.1079,
+        -16.2907,
+        32.883
+      ],
+      "L": [
+        15.5637,
+        -8.9829,
+        30.2112
+      ]
+    }
+  },
+  "G-VTS4": {
+    "passed": true,
+    "blink_trough": 0.0057,
+    "max_closure_delay_frames": 0
+  },
+  "G-VTS5": {
+    "passed": true,
+    "pitch_at_20deg": 30.0,
+    "independent_brow_dy": {
+      "R": [
+        9.6827,
+        -9.6782
+      ],
+      "L": [
+        -10.0686,
+        10.0726
+      ]
+    }
+  },
+  "extreme_wink_max_leak": 0.0,
+  "passed": true,
+  "failures": []
+}

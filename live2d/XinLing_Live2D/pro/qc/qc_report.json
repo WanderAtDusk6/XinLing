@@ -1,0 +1,504 @@
+{
+  "pass": true,
+  "psd": "pro\\XinLingPro.psd",
+  "canvas": [
+    3328,
+    4992
+  ],
+  "layer_count": 41,
+  "palette_calibrated": {
+    "skin_rgb": [
+      242.0,
+      224.0,
+      220.0
+    ],
+    "hair_rgb": [
+      222.0,
+      198.0,
+      201.0
+    ]
+  },
+  "rest_composite_psnr_db": 30.34,
+  "schema_errors": [],
+  "g3_errors": [],
+  "back_hair_spec": {
+    "pass": true,
+    "bh1_contour_coincidence": 0.0166,
+    "bh2_occluded_high_grad_ratio": 0.0557,
+    "bh3_enclosed_holes": 0,
+    "visible_px": 101209,
+    "occluded_px": 533368,
+    "warnings": [],
+    "errors": []
+  },
+  "g7_stress": {
+    "pass": true,
+    "renders": [
+      "pro\\qc\\stress_g7\\g7_01_chin_lift.png",
+      "pro\\qc\\stress_g7\\g7_02_bangs_lift.png",
+      "pro\\qc\\stress_g7\\g7_03_side_hair_swing.png",
+      "pro\\qc\\stress_g7\\g7_04_upper_lash_drop.png",
+      "pro\\qc\\stress_g7\\g7_05_fullbody_limb_garment_sway.png",
+      "pro\\qc\\stress_g7\\g7_06_hair_isolated_chroma.png",
+      "pro\\qc\\stress_g7\\g7_07_hidden_overlap_margin.png",
+      "pro\\qc\\stress_g7\\g7_08_p0_vs_p1_diff4x.png"
+    ],
+    "errors": []
+  },
+  "tiles_400pct_count": 0,
+  "tiles_400pct_filter": "all",
+  "per_layer": {
+    "后发_BackHair": {
+      "pass": true,
+      "role": "back_hair",
+      "n_cc_raw": 4,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "猫耳_CatEarR": {
+      "pass": true,
+      "role": "ear_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "猫耳_CatEarL": {
+      "pass": true,
+      "role": "ear_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "腿_LegR": {
+      "pass": true,
+      "role": "leg_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "腿_LegL": {
+      "pass": true,
+      "role": "leg_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 3,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "裙子_Skirt": {
+      "pass": true,
+      "role": "skirt",
+      "n_cc_raw": 3,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "衬衫_Shirt": {
+      "pass": true,
+      "role": "shirt",
+      "n_cc_raw": 2,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "脖子_Neck": {
+      "pass": true,
+      "role": "neck",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "前衣领_Collar": {
+      "pass": true,
+      "role": "collar",
+      "n_cc_raw": 2,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "领结_Ribbon": {
+      "pass": true,
+      "role": "ribbon",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "脸_Face": {
+      "pass": true,
+      "role": "face_base",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "腮红_BlushR": {
+      "pass": true,
+      "role": "cheek_blush",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 0,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "腮红_BlushL": {
+      "pass": true,
+      "role": "cheek_blush",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 0,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "眼白_EyeWhiteR": {
+      "pass": true,
+      "role": "eye_white_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 0,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "虹膜_IrisFullR": {
+      "pass": true,
+      "role": "iris_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "眼白_EyeWhiteL": {
+      "pass": true,
+      "role": "eye_white_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 0,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "虹膜_IrisFullL": {
+      "pass": true,
+      "role": "iris_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "下眼睑_LowerEyelidMaskR": {
+      "pass": true,
+      "role": "lower_eyelid_skin_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 0,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "下眼线_EyelashLowerR": {
+      "pass": true,
+      "role": "eye_lower_lash_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "外眼角_OuterCornerHookR": {
+      "pass": true,
+      "role": "outer_corner_hook_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "睫毛_EyelashUpperR": {
+      "pass": true,
+      "role": "eye_upper_lash_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "眼影_EyeTopShadowR": {
+      "pass": true,
+      "role": "eye_open_shading_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 0,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "闭眼_EyeClosedR": {
+      "pass": true,
+      "role": "eye_closed_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "笑眼_EyeSmileR": {
+      "pass": true,
+      "role": "eye_smile_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "下眼睑_LowerEyelidMaskL": {
+      "pass": true,
+      "role": "lower_eyelid_skin_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 0,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "下眼线_EyelashLowerL": {
+      "pass": true,
+      "role": "eye_lower_lash_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "外眼角_OuterCornerHookL": {
+      "pass": true,
+      "role": "outer_corner_hook_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "睫毛_EyelashUpperL": {
+      "pass": true,
+      "role": "eye_upper_lash_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "眼影_EyeTopShadowL": {
+      "pass": true,
+      "role": "eye_open_shading_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 0,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "闭眼_EyeClosedL": {
+      "pass": true,
+      "role": "eye_closed_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "笑眼_EyeSmileL": {
+      "pass": true,
+      "role": "eye_smile_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "闭嘴_MouthClosed": {
+      "pass": true,
+      "role": "mouth_closed",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "嘴型遮罩_MouthMask": {
+      "pass": true,
+      "role": "mouth_mask",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 0,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "口腔_MouthInner": {
+      "pass": true,
+      "role": "mouth_inner",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "下唇_MouthLower": {
+      "pass": true,
+      "role": "mouth_lower_lip",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "上唇_MouthUpper": {
+      "pass": true,
+      "role": "mouth_upper_lip",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "眉毛_EyebrowR": {
+      "pass": true,
+      "role": "brow_R",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "眉毛_EyebrowL": {
+      "pass": true,
+      "role": "brow_L",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 1,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "侧发_SideHairR": {
+      "pass": true,
+      "role": "side_hair_R",
+      "n_cc_raw": 2,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "侧发_SideHairL": {
+      "pass": true,
+      "role": "side_hair_L",
+      "n_cc_raw": 3,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 3,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    },
+    "刘海_FrontBangs": {
+      "pass": true,
+      "role": "front_hair",
+      "n_cc_raw": 1,
+      "stray_px": 0,
+      "dirty_transparent_rgb_px": 0,
+      "bbox_margin_px": 2,
+      "enclosed_holes": 0,
+      "contam_px": 0,
+      "errors": []
+    }
+  },
+  "all_errors": []
+}
